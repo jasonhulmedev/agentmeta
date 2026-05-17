@@ -1,0 +1,59 @@
+{
+  "name": "agentmeta",
+  "version": "0.1.0",
+  "description": "Structured, machine-readable, code-resident metadata for agent-legible codebases.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "tsc -p tsconfig.test.json && node --test 'tests-dist/tests/*.test.js'",
+    "clean": "rm -rf dist tests-dist"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agent",
+    "agentmeta",
+    "metadata",
+    "intent",
+    "documentation",
+    "typescript",
+    "ai",
+    "llm",
+    "spec",
+    "decorator"
+  ],
+  "homepage": "https://github.com/jasonh/agentmeta",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasonh/agentmeta.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jasonh/agentmeta/issues"
+  }
+}
